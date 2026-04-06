@@ -1,0 +1,3 @@
+/connectivity 并发5 阈值85 重试2
+007吃瓜直连1 *.qrciundy.com
+007吃瓜备用 https://cg007.net

@@ -1,0 +1,13 @@
+{
+  "name": "domain-connectivity-mac",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mac itdog domain connectivity checker",
+  "main": "url_connectivity_from_txt.js",
+  "scripts": {
+    "check": "node url_connectivity_from_txt.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.54.2"
+  }
+}
